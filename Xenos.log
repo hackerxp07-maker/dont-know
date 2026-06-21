@@ -1,0 +1,44 @@
+2026-03-22 20:42:25 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-22 20:42:42 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 7092, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-22 20:42:42 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\YimMenu.dll'
+
+2026-03-22 22:38:31 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-22 22:41:56 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 3444, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-22 22:41:56 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\YimMenu.dll'
+2026-03-22 22:58:06 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 5660, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-22 22:58:06 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\YimMenu.dll'
+2026-03-22 23:01:42 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 3420, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-22 23:01:42 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\YimMenu.dll'
+2026-03-27 22:32:53 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-27 22:32:53 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+2026-03-27 22:33:32 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 5300, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-27 22:33:32 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-03-27 22:59:34 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-27 22:59:34 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+2026-03-27 23:05:15 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 9280, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-27 23:05:15 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-03-28 19:52:03 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-28 19:52:03 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+2026-03-28 19:54:00 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 8740, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-28 19:54:00 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-03-28 19:58:12 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 6084, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-28 19:58:12 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-03-31 21:45:23 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-31 21:45:23 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+2026-03-31 21:49:13 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 5564, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-31 21:49:13 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-03-31 21:49:42 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-03-31 21:49:42 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+
+2026-03-31 21:51:20 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 8564, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-03-31 21:51:20 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-04-01 20:28:30 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-04-01 20:28:30 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+2026-04-01 20:29:19 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 11260, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-04-01 20:29:19 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+2026-04-01 21:15:23 *NORMAL*     Started on Windows 10.0.0.19045 x64. Driver status: 0xC0000225
+2026-04-01 21:15:24 *ERROR*      File "C:\Users\Shafntry\Desktop\YimMenu.dll" is not a valid PE image
+
+2026-04-01 21:17:32 *CRITICAL*   Injection initiated. Mode: 0, process type: 0, pid: 9000, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2026-04-01 21:17:32 *CRITICAL*   Injecting image 'C:\Users\Shafntry\Desktop\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\GTA  5  LEGACY 1.73\YimMenu.dll'
+
